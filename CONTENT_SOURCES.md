@@ -66,3 +66,8 @@ Water-damage steps follow only the water-damage page: address the source, extrac
 - `assets/team-stairs.jpg`, `vans-crew.jpg`, `work-technician.jpg`, `work-floor-1.jpg`, `work-floor-2.jpg` — business photos. No stock photos. Shutterstock gallery files were not used.
 - The mockup’s static OpenStreetMap images are not used; the page embeds a live Google Map.
 - `fonts/` — Manrope and Source Sans 3 variable fonts, self-hosted.
+
+## Logo and brand colors
+
+- **Logo found:** Yes. Facebook profile image (red “QUALITY” serif on navy, “CARPET & UPHOLSTERY CLEANING”) saved as `assets/logo.jpg`. Source: https://www.facebook.com/QualityBCS. Matching wordmark also appears in the website header banner (`quality-cleaning` / logo-header image on http://www.carpetcleaningcollegestation.com/).
+- **Brand colors used:** Navy `#00408A` (also in site CSS) and red `#C41E3A` from the Facebook/logo treatment, with light blue-gray surfaces replacing the prior teal/lime pitch palette. Logo appears in the header and footer.
